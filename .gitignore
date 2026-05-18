@@ -1,0 +1,26 @@
+# secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+*-credentials.json
+*-service-account*.json
+gcloud-credentials*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# python (на випадок локального запуску через pandas)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# transient data outputs (raw CSV у data/ - залишаємо)
+data/processed/
+data/*.parquet
+*.duckdb
